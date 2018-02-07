@@ -217,8 +217,8 @@
 <a class="faqentry" name="item_6"><b>RSSOwl stopped working. What shall I do?</p>
 <p>
   This entry will help you in case RSSOwl refuses to start up or you see errors showing up while using RSSOwl. You can help the developers
-  making RSSOwl more reliable by <a href="mailto:crash-report@rssowl.org">letting them know</a> about the issues you see. Make sure to
-    attach the error log that you can find <a href="http://www.rssowl.org#item_5">here</a>.
+  making RSSOwl more reliable by posting at <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">https://github.com/Xyrio/RSSOwlnix/issues</a> about the issues you see. Make sure to
+    paste the error log that you can find <a href="#item_5">here</a>.
   <br /><br />
   All the data of RSSOwl lives in a single database. Under certain circumstances, this database can get into a state where RSSOwl is no longer
   able to properly function. These circumstances usually are a computer crash or a power-cut. We built RSSOwl to be reliable even in these
@@ -764,7 +764,7 @@
 
 <a class="faqentry" name="item_15"><b>Is it possible to contact the developers?</p>
 <p>
-  You can use the <a href="https://github.com/Xyrio/RSSOwlnix/issues target="_blank">issues tracker</a>.
+  You can use the <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">issues tracker</a>.
 </p>
 
 <a class="faqentry" name="item_16"><b>Is there instructions on how to build RSSOwl from source?</p>
@@ -775,5 +775,5 @@
 <a class="faqentry" name="item_17"><b>I have a question that is not answered in this FAQ. What can I do?</p>
 <p>
   Consider starting the RSSOwl Tutorial from <i>Help | Tutorial</i> that will help you getting started with RSSOwl.
-  You can also use <a href="https://github.com/Xyrio/RSSOwlnix/issues target="_blank">issues tracker</a> to ask questions. 
+  You can also use <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">issues tracker</a> to ask questions. 
 </p>
