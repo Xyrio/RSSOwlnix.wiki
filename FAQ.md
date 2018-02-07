@@ -327,7 +327,7 @@
     <li>Add a new startup property to rssowl named <b>-Dorg.eclipse.swt.browser.XULRunnerPath=[XULRunner Runtime Directory]</b></li>
     <li>Start RSSOwl and it will pick up the browser from the provided location </li>
   </ul>
-  Please refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with parameters like that.
+  Please refer to <a href="#item_7a">this FAQ entry</a> how to start RSSOwl with parameters like that.
 </p>
 
 <a class="faqentry" name="item_6c"><b>How can I get the best performance out of RSSOwl?</p>
@@ -389,7 +389,7 @@
   (since 2.4.0-beta currently not supported)
   If your operating system language is different from the language you want RSSOwl to use in, you have to tell RSSOwl to use a specific language. In order to do so,
   start RSSOwl with an additional parameter <i>-nl</i> followed by the two letter language code, for example: <i>-nl de</i> for german. 
-  Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like that.
+  Refer to <a href="#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like that.
 </p>
 
 <a class="faqentry" name="item_langtrans"><b>Some words in RSSOwl are wrong or not translated in my version</p>
@@ -415,8 +415,7 @@
 
 <a class="faqentry" name="item_7"><b>Is there any tutorial available?</p>
 <p>
-  Yes! Just select <i>Help | Tutorial</i> or press <i>F1</i>. You can also take a look at the <a href="http://www.rssowl.org/overview">Overview</a> page on this web site that
-  describes many of the features in RSSOwl.
+  Yes! Just select <i>Help | Tutorial</i> or press <i>F1</i>. 
 </p>
 
 <a class="faqentry" name="item_uselang"><b>Can I use RSSOwl in my language?</p>
@@ -458,7 +457,7 @@
 
 <a class="faqentry" name="item_9"><b>What are the supported arguments of the launcher of RSSOwl?</p>
 <p>
-  Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like the following.
+  Refer to <a href="#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like the following.
   <ul>
     <li><i>-nosplash</i> will hide the splash screen on startup</li>
     <li><i>-data &lt;path&gt;</i> denotes the directory to use for storing the profile</li>
@@ -488,7 +487,7 @@
 <a class="faqentry" name="item_10"><b>How do I disable the splash-screen on startup?</p>
 <p>
   Just pass <i>-noSplash</i> to the rssowl launcher. Example: <i>rssowl.exe -noSplash</i> on windows.
-  Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl
+  Refer to <a href="#item_7a">this FAQ entry</a> how to start RSSOwl
   with a parameter like that.
 </p>
 
@@ -694,7 +693,7 @@
     <li>Use the following format for the username: <i>DOMAIN\Username</i></li>
     <li>RSSOwl will then extract the domain from the username for NTLM authentication</li>
   </ul>
-  Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl
+  Refer to <a href="#item_7a">this FAQ entry</a> how to start RSSOwl
   with a parameter.
 </p>
 
@@ -702,7 +701,7 @@
 <p>
     RSSOwl checks for updates on each startup. This eventually brings up a dialog asking for proxy credentials.
   You can disable the automatic update check setting a startup parameter <i>-vmargs -DdisableUpdate=true</i>. 
-  Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl
+  Refer to <a href="#item_7a">this FAQ entry</a> how to start RSSOwl
   with a parameter.
 </p>
 
