@@ -383,6 +383,7 @@
 
 <a class="faqentry" name="item_langerror"><b>RSSOwl is not using the language if selected, why?</p>
 <p>
+  (since 2.4.0-beta currently not supported)
   If your operating system language is different from the language you want RSSOwl to use in, you have to tell RSSOwl to use a specific language. In order to do so,
   start RSSOwl with an additional parameter <i>-nl</i> followed by the two letter language code, for example: <i>-nl de</i> for german. 
   Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like that.
@@ -417,6 +418,7 @@
 
 <a class="faqentry" name="item_uselang"><b>Can I use RSSOwl in my language?</p>
 <p>
+  (since 2.4.0-beta currently not supported)
   Yes! RSSOwl is translated into different languages. You can either download a translated version from our <a href="http://www.rssowl.org/download">downloads page</a> or install additional languages into
   your RSSOwl (<i>Tools | Language | Download Additional Languages</i>). If your language is not supported yet, you can <a href="http://www.rssowl.org/node/287">help us</a>.
 </p>
