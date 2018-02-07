@@ -394,7 +394,7 @@
 
 <a class="faqentry" name="item_langtrans"><b>Some words in RSSOwl are wrong or not translated in my version</p>
 <p>
-  The translations of RSSOwl are provided by the community and there is lots of work involved. However, some words might be missing from the translation or translated
+  (since 2.4.0-beta currently not supported) The translations of RSSOwl are provided by the community and there is lots of work involved. However, some words might be missing from the translation or translated
   wrong. In this case, you can help us out correcting the translation. Please <a href="http://wiki.rssowl.org/index.php/Translation">read on in our wiki</a> if you can help us.
 </p>
 
