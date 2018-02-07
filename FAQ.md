@@ -472,7 +472,6 @@
         <li style="padding-left: 15px;"><i>-Dport=&lt;Port&gt;</i> will use the provided port to display the content of news </li>
         <li style="padding-left: 15px;"><i>-DenableNtlmProxy</i> will enable support for NTLM proxy</li>
         <li style="padding-left: 15px;"><i>-Duser.timezone=&lt;zone&gt;</i> will use the provided <a href="http://bytes.com/topic/java/answers/15954-alphabetic-java-time-zones-continent-ocean-city-format" target="_blank">Timezone</a> for the dates of news </li>
-        <li style="padding-left: 15px;"><i>-DaddonSites=&lt;URL&gt;|&lt;URL&gt;|&lt;URL&gt;|...</i> will look for addons on the provided sites</li>
         <li style="padding-left: 15px;"><i>-DshortDateFormat=&lt;format&gt;</i> the <a href="http://java.sun.com/j2se/1.4.2/docs/api/java/text/SimpleDateFormat.html" target="_blank">format</a> used to render dates in the news table</li>
         <li style="padding-left: 15px;"><i>-DlongDateFormat=&lt;format&gt;</i> the <a href="http://java.sun.com/j2se/1.4.2/docs/api/java/text/SimpleDateFormat.html" target="_blank">format</a> used to render dates in the article</li>
         <li style="padding-left: 15px;"><i>-DshortTimeFormat=&lt;format&gt;</i> the <a href="http://java.sun.com/j2se/1.4.2/docs/api/java/text/SimpleDateFormat.html" target="_blank">format</a> used to render times in the article</li>
