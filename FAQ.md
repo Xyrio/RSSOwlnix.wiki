@@ -764,9 +764,7 @@
 
 <a class="faqentry" name="item_15"><b>Is it possible to contact the developers?</p>
 <p>
-  Either <a href="http://www.rssowl.org/contact">contact</a> Benjamin, or visit us
-    in our IRC Channel <a href="irc://irc.freenode.net/rssowl">#rssowl</a> at irc.freenode.net. Also
-    consider visiting our <a href="http://sourceforge.net/projects/rssowl/forums" target="_blank">public forums</a> to ask questions. 
+  You can use the <a href="https://github.com/Xyrio/RSSOwlnix/issues target="_blank">issues tracker</a>.
 </p>
 
 <a class="faqentry" name="item_16"><b>Is there instructions on how to build RSSOwl from source?</p>
@@ -777,7 +775,5 @@
 <a class="faqentry" name="item_17"><b>I have a question that is not answered in this FAQ. What can I do?</p>
 <p>
   Consider starting the RSSOwl Tutorial from <i>Help | Tutorial</i> that will help you getting started with RSSOwl.
-  You can also use our <a href="http://sourceforge.net/projects/rssowl/forums" target="_blank">public forums</a> to ask questions. 
-  Otherwise, either <a href="http://www.rssowl.org/contact">contact</a> Benjamin, or visit us
-    in our IRC Channel <a href="irc://irc.freenode.net/rssowl">#rssowl</a> at irc.freenode.net.
+  You can also use <a href="https://github.com/Xyrio/RSSOwlnix/issues target="_blank">issues tracker</a> to ask questions. 
 </p>
