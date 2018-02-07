@@ -217,7 +217,7 @@
 <a class="faqentry" name="item_6"><b>RSSOwl stopped working. What shall I do?</p>
 <p>
   This entry will help you in case RSSOwl refuses to start up or you see errors showing up while using RSSOwl. You can help the developers
-  making RSSOwl more reliable by posting at <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">https://github.com/Xyrio/RSSOwlnix/issues</a> about the issues you see. Make sure to
+  making RSSOwl more reliable by posting on the <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">issue tracker</a> about the issues you see. Make sure to
     paste the error log that you can find <a href="#item_5">here</a>.
   <br /><br />
   All the data of RSSOwl lives in a single database. Under certain circumstances, this database can get into a state where RSSOwl is no longer
@@ -268,7 +268,7 @@
       <li>Select all Import Options</li>
       <li>Finish and Restart</li>
     </ul>
-    If RSSOwl still fails to work properly, consider opening a bug report at <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">https://github.com/Xyrio/RSSOwlnix/issues</a>. <br /><br />
+    If RSSOwl still fails to work properly, consider opening a bug report on the <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">issue tracker</a>. <br /><br />
     Once RSSOwl works again, make sure to start it as before without the extra startup parameters.
 </p>
 
@@ -401,12 +401,12 @@
 
 <a class="faqentry" name="item_6b"><b>I found a bug or would like to suggest an enhancement. Where can I report it?</p>
 <p>
-  https://github.com/Xyrio/RSSOwlnix/issues
+  <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">issue tracker</a>
 </p>
 
 <a class="faqentry" name="item_6c"><b>Is there a portable version?</p>
 <p>
-  see https://github.com/Xyrio/RSSOwlnix/wiki/Portable
+  <a href="https://github.com/Xyrio/RSSOwlnix/wiki/Portable" target="_blank">Portable</a>
 </p>
 
 <a class="faqentry" name="item_7"><b>Is there any tutorial available?</p>
