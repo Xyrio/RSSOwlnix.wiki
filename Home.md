@@ -1,1 +1,1 @@
-Welcome to the RSSOwl wiki!
+Welcome to the RSSOwlnix wiki!
