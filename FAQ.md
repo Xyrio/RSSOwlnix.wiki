@@ -72,11 +72,13 @@
 <a class="faqentry" name="item_0">What are the requirements to run RSSOwl?</a>
 <p>
   In order to run RSSOwl, make sure that <a href="http://java.com/en/download/manual.jsp" target="_blank">Java</a> is installed.
-  We recommend using <b>version 6</b>, but <b>version 5</b> is sufficient too.
+  2.2.1 needs at least java 5 32bit and at most java 8 32bit.
+  See release page for required java version for other <a href="https://github.com/Xyrio/RSSOwlnix/releases" target="_blank">releases</a>
 </p>
 
 <a class="faqentry" name="item_1">I am not sure if I use the latest RSSOwl version.</a>
 <p>
+  (auto update in 2.4.0-beta currently not working)
   To make sure you run the latest version of RSSOwl you might check for an update (just click <i>Help | Check for updates</i>). By default RSSOwl automatically performs 
   an update check after startup.<br /> This setting may be changed (just unselect <i>Tools | Preferences | View | Check for Program Updates after startup</i>).
 </p>
@@ -90,6 +92,7 @@
 
 <a class="faqentry" name="item_2a"><b>Why is the automatic update not working?</p>
 <p>
+  (currently not working in 2.4.0-beta)
   This can happen in rare situations but is easy to solve. Follow these instructions:
   <ul>
     <li>Exit RSSOwl</li>
