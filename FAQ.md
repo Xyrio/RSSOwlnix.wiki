@@ -769,7 +769,7 @@
 
 <a class="faqentry" name="item_16"><b>Is there instructions on how to build RSSOwl from source?</p>
 <p>
-  <a href="http://wiki.rssowl.org/index.php/Build_RSSOwl_2.0" target="_blank">Yes!</a>
+  Not currently.
 </p>
 
 <a class="faqentry" name="item_17"><b>I have a question that is not answered in this FAQ. What can I do?</p>
