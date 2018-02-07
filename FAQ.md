@@ -14,6 +14,7 @@
   <li><a href="#item_macfirewall">On Mac I am always being asked to allow incoming network connections for RSSOwl, why?</a></li>
   <li><a href="#item_langtrans">Some words in RSSOwl are wrong or not translated in my version</a></li>
   <li><a href="#item_6b">I found a bug or would like to suggest an enhancement. Where can I report it?</a></li>
+  <li><a href="#item_6c">Is there a portable version?</a></li>
 </ul>
 
 <b>Install and Update questions:</b><br />
@@ -23,7 +24,7 @@
   <li><a href="#item_2">How do I update from previous versions?</a></li>
   <li><a href="#item_2a">Why is the automatic update not working?</a></li>
   <li><a href="#item_3">How do I update from RSSOwl 1 to RSSOwl 2?</a></li>
-  <li><a href="#item_4">How do I install RSSOwl into Eclipse?</a></li>
+  <li><a href="#item_4">How do I install RSSOwl into Eclipse? (only until 2.2.1)</a></li>
   <li><a href="#item_4a">Can RSSOwl be installed silently and unattended?</a></li>
   <li><a href="#item_4aa">How do I specify the location of the profile folder?</a></li>
   <li><a href="#item_4b">Is it possible to install RSSOwl with a preset list of feeds?</a></li>
@@ -46,7 +47,6 @@
   <li><a href="#item_10d2">RSSOwl refuses to open my feed on startup!</a></li>
   <li><a href="#item_10e">Can links open external in the background?</a></li>
   <li><a href="#item_11a">Is it possible to use RSSOwl on a different PC and keep my settings and articles?</a></li>
-  <li><a href="#item_11aa">Is it possible to import subscriptions from Google Reader?</a></li>
   <li><a href="#item_11b">Which newsfeed formats are supported?</a></li>
   <li><a href="#item_11b1">What are the steps to install an add-on to RSSOwl?</a></li>
   <li><a href="#item_11b2">What are the steps to uninstall an add-on from RSSOwl?</a></li>
@@ -120,7 +120,7 @@
     and RSSOwl 2 are not the same. Simply start RSSOwl 1 and all your data is back where you left it!
 </p>
 
-<a class="faqentry" name="item_4"><b>How do I install RSSOwl into Eclipse?</p>
+<a class="faqentry" name="item_4"><b>How do I install RSSOwl into Eclipse? (only until 2.2.1)</p>
 <p>
   Instructions for <b>Eclipse 3.4.x</b>:
   <ul>
@@ -187,11 +187,10 @@
     external drive. 
 </p>
 
-
 <a class="faqentry" name="item_4b"><b>Is it possible to install RSSOwl with a preset list of feeds?</p>
 <p>
   Yes! You can point RSSOwl to a OPML file that it should import on the first startup. Just start RSSOwl
-  like this: <i>rssowl -vmargs -Dimport=&lt;OPML File&gt;</i>. Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl
+  like this: <i>rssowl -vmargs -Dimport=&lt;OPML File&gt;</i>. Refer to <a href="#item_7a">this FAQ entry</a> how to start RSSOwl
   with a parameter like that. You can create such an OPML file by selecting
   <i>File | Export</i> from RSSOwl itself. It is even possible to include settings, labels and news filters.
 </p>
@@ -253,7 +252,6 @@
     <br /><br />
     Rename the chosen backup to <b>rssowl.db</b> and start RSSOwl with a special startup parameter that will indicate the changes you made:<br />
     <pre>-vmargs -Drssowl.reindex=true -Xmx1024m</pre> 
-    Please refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with parameters like that.
     <br/><br/>
     In case none of the backups result in a working RSSOwl, you can still recover your list of subscriptions, saved searches, news bins, labels, news filters and settings by
     importing either <b>backup.opml</b> or <b>backup_weekly.opml</b> from the profile directory. The former is a daily backup while the latter is a backup from 
@@ -270,8 +268,7 @@
       <li>Select all Import Options</li>
       <li>Finish and Restart</li>
     </ul>
-    If RSSOwl still fails to work properly, consider opening a bug report at <a href="http://dev.rssowl.org" target="_blank">http://dev.rssowl.org</a>. Make sure to
-    attach the error log that you can find <a href="http://www.rssowl.org#item_5">here</a>.<br /><br />
+    If RSSOwl still fails to work properly, consider opening a bug report at <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">https://github.com/Xyrio/RSSOwlnix/issues</a>. <br /><br />
     Once RSSOwl works again, make sure to start it as before without the extra startup parameters.
 </p>
 
@@ -404,7 +401,12 @@
 
 <a class="faqentry" name="item_6b"><b>I found a bug or would like to suggest an enhancement. Where can I report it?</p>
 <p>
-  We use our Forum to track suggestions and bug reports. Please report anything to <a href="http://dev.rssowl.org" target="_blank">http://dev.rssowl.org</a>.
+  https://github.com/Xyrio/RSSOwlnix/issues
+</p>
+
+<a class="faqentry" name="item_6c"><b>Is there a portable version?</p>
+<p>
+  see https://github.com/Xyrio/RSSOwlnix/wiki/Portable
 </p>
 
 <a class="faqentry" name="item_7"><b>Is there any tutorial available?</p>
@@ -595,12 +597,6 @@
   Yes! Simply run <i>File | Export</i> and select all your feeds, labels, filters and preferences. On the other
   PC, start RSSOwl and select <i>File | Import</i> to import everything back. 
   <br /><br />
-  In order to also keep your articles synchronized between different PCs, you should configure <a href="http://www.rssowl.org#item_gr">Google Reader Synchronization</a>.
-</p>
-
-<a class="faqentry" name="item_11aa"><b>Is it possible to import subscriptions from Google Reader?</p>
-<p>
-  Yes! Simply run <i>File | Import</i> and select to import from Google Reader. 
 </p>
 
 <a class="faqentry" name="item_11b">Which newsfeed formats are supported?</p>
@@ -754,7 +750,7 @@
   RSSOwl 2.0 uses a couple of technologies that make it possible to add new features
     very easily and allows one to manage, search and read news in a way that is far beyond
     what RSSOwl 1.x supports. <br><br>
-    Please refer to <a href="http://www.rssowl.org#item_6c">this FAQ entry</a> how to
+    Please refer to <a href="#item_6c">this FAQ entry</a> how to
     improve RSSOwl for best performance.
     <br><br>
     If you are subscribed to more than 200 feeds, you will notice that RSSOwl 2.0 performs
