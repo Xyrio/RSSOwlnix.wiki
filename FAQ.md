@@ -389,7 +389,8 @@
   (since 2.4.0-beta currently not supported)
   If your operating system language is different from the language you want RSSOwl to use in, you have to tell RSSOwl to use a specific language. In order to do so,
   start RSSOwl with an additional parameter <i>-nl</i> followed by the two letter language code, for example: <i>-nl de</i> for german. 
-  Refer to <a href="#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like that.
+  Refer to <a href="#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like that. 
+  Alternatively you can add the following line to rssowl.ini somewhere after the -vmargs line, first 2 letters are the language and the other 2 the country: -Duser.language=en_US
 </p>
 
 <a class="faqentry" name="item_langtrans"><b>Some words in RSSOwl are wrong or not translated in my version</p>
