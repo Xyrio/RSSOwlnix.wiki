@@ -10,14 +10,10 @@ like from c:\program files (x86)\java\jre8
 to like U:\rssowl\jre
 so that this exists: U:\rssowl\jre\bin\java.exe
 
-- change data folder location in U:\rssowl\configuration\config.ini
-remove here all @user.home/
-
-like before
-
-osgi.instance.area.default=@user.home/.rssowl2
-
-osgi.configuration.area=@user.home/.rssowl2/config221
+- change data folder location in U:\rssowl\configuration\config.ini remove here all @user.home/ \
+like before \
+osgi.instance.area.default=@user.home/.rssowl2 \
+osgi.configuration.area=@user.home/.rssowl2/config221 \
 
 like after
 
