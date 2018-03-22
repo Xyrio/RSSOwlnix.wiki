@@ -1,6 +1,3 @@
-
-# How To Install Addons/Translations
-
 - menu: Help / Install New Software...
 - Work with: All Available Sites \
 off - group items by category \
