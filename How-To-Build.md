@@ -160,3 +160,13 @@ note: p2 updating does not work when started like this.
 |releng/target_platform                   | defines which external dependencies to download (eclipse way) (used by maven tycho)
 |releng/update                            | generates a repository for program updates (maven)
 |RSSOwlnix                                | root (maven)
+
+
+# Build Addons
+
+1. TODO
+
+
+# Build Translations
+
+1. TODO
