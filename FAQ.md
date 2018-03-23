@@ -393,7 +393,7 @@
 
 <a class="faqentry" name="item_langtrans"><b>Some words in RSSOwlnix are wrong or not translated in my version</p>
 <p>
-  The translations of RSSOwlnix are provided by the community and there is lots of work involved. However, some words might be missing from the translation or translated wrong. In this case, you can help us out correcting the translation. You may report it to <a href="https://github.com/Xyrio/RSSOwlnix-plugins-translation/issues">https://github.com/Xyrio/RSSOwlnix-plugins-translation/issues</a>.
+  The translations of RSSOwlnix are provided by the community and there is lots of work involved. However, some words might be missing from the translation or translated wrong. In this case, you can help us out correcting the translation. You may report it to <a href="https://github.com/Xyrio/RSSOwlnix-plugins-translation/issues">Translations Project Issue Tracker</a>.
 </p>
 
 <a class="faqentry" name="item_macfirewall"><b>On Mac I am always being asked to allow incoming network connections for RSSOwlnix, why?</p>
@@ -403,12 +403,12 @@
 
 <a class="faqentry" name="item_6b"><b>I found a bug or would like to suggest an enhancement. Where can I report it?</p>
 <p>
-  <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">issue tracker</a>
+  <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">RSSOwlnix Project Issue Tracker</a>
 </p>
 
 <a class="faqentry" name="item_6c"><b>Is there a portable version?</p>
 <p>
-  <a href="https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Portable" target="_blank">https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Portable</a>
+  <a href="https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Portable" target="_blank">How To Portable</a>
 </p>
 
 <a class="faqentry" name="item_7"><b>Is there any tutorial available?</p>
@@ -418,8 +418,8 @@
 
 <a class="faqentry" name="item_uselang"><b>Can I use RSSOwlnix in my language?</p>
 <p>
-  see <a href="https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Install-Addons-or-Translations">https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Install-Addons-or-Translations</a>
-  or <a href="https://github.com/Xyrio/RSSOwlnix-plugins-translation/issues">https://github.com/Xyrio/RSSOwlnix-plugins-translation/issues</a> for the translation project.
+  see <a href="https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Install-Addons-or-Translations">How To Install Addons or Translations</a>
+  or <a href="https://github.com/Xyrio/RSSOwlnix-plugins-translation/issues">Translations Project Issue Tracker</a> for the translation project.
 </p>
 
 <a class="faqentry" name="item_7a"><b>How can I start RSSOwlnix with specific parameters?</p>
