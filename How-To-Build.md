@@ -75,7 +75,7 @@ in eclipse you have 2 ways to build, using maven or with eclipse's PDE build sys
 
 ## Eclipse Configuration
 
-menu: Window | Preferences | Java | Installed JREs
+menu: `Window | Preferences | Java | Installed JREs`
 
 1. remove the entry (jre...)
 1. click add...
