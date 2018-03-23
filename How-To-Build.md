@@ -14,7 +14,7 @@
   * [Run Tests from Eclipse](#run-tests-from-eclipse)
     + [Run all Tests from Eclipse](#run-all-tests-from-eclipse)
     + [Run one Test from Eclipse](#run-one-test-from-eclipse)
-- [Project Structure](#project-structure)
+- [RSSOwlnix Project Structure](#rssowlnix-project-structure)
 - [Build Addons](#build-addons)
 - [Build Translations](#build-translations)
 
@@ -150,7 +150,7 @@ note: p2 updating does not work when started like this.
 1. right click the test file: Run As | JUnit Plug-in Test
 
 
-# Project Structure
+# RSSOwlnix Project Structure
 
 - feature: eclipse feature project, used to collect everything into one, makes updating easier. project doesnt contain code.
 - plugin: eclipse plugins are the projects with code or ressources.
