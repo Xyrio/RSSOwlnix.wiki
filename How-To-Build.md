@@ -212,12 +212,12 @@ note: p2 updating does not work when started like this.
 1. open a feature project and double click feature.xml to open
 1. click the icon at top right for "Export a deployable feature"
 1. check one or more features
-1. Directory: the output directory for the p2 repository
-1. tab Options: 
-    - on = Package as individual JAR archives
-    - on = Generate p2 repository
-    - on = Allow for binary cycles in target platform
-    - rest off
+    - Directory: the output directory for the p2 repository
+    - tab Options: 
+      + on = Package as individual JAR archives
+      + on = Generate p2 repository
+      + on = Allow for binary cycles in target platform
+      + rest off
 1. you can use a file system urls like: `file:/C:\folder` to update - https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Install-Addons-or-Translations
 
 
@@ -240,12 +240,12 @@ note: p2 updating does not work when started like this.
 1. open a feature project and double click feature.xml to open
 1. click the icon at top right for "Export a deployable feature"
 1. check one or more features
-1. Directory: the output directory for the p2 repository
-1. tab Options: 
-    - on = Package as individual JAR archives
-    - on = Generate p2 repository
-    - on = Allow for binary cycles in target platform
-    - rest off
+    - Directory: the output directory for the p2 repository
+    - tab Options: 
+      + on = Package as individual JAR archives
+      + on = Generate p2 repository
+      + on = Allow for binary cycles in target platform
+      + rest off
 1. you can use a file system urls like: `file:/C:\folder` to update - https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Install-Addons-or-Translations
 
 
