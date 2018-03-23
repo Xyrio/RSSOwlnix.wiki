@@ -1,6 +1,22 @@
 ##### Table of Contents
-[Overview](#Overview)  
-[Console (very easy)](#Console-(very-easy))  
+- [Overview](#overview)
+- [Console (very easy)](#console-very-easy)
+- [Eclipse](#eclipse)
+  * [Eclipse Preparations](#eclipse-preparations)
+  * [Eclipse Configuration](#eclipse-configuration)
+  * [Adding source code to Eclipse](#adding-source-code-to-eclipse)
+  * [Maven in Eclipse (easy)](#maven-in-eclipse-easy)
+  * [Eclipse PDE build system (not so easy)](#eclipse-pde-build-system-not-so-easy)
+    + [Eclipse Target Platform](#eclipse-target-platform)
+    + [Eclipse Exporting Product](#eclipse-exporting-product)
+  * [Run Program from Eclipse](#run-program-from-eclipse)
+    + [Common errors](#common-errors)
+  * [Run Tests from Eclipse](#run-tests-from-eclipse)
+    + [Run all Tests from Eclipse](#run-all-tests-from-eclipse)
+    + [Run one Test from Eclipse](#run-one-test-from-eclipse)
+- [Project Structure](#project-structure)
+- [Build Addons](#build-addons)
+- [Build Translations](#build-translations)
 
 # Overview
 
@@ -35,13 +51,13 @@ build from console using maven then run standalone
 
 in eclipse you have 2 ways to build, using maven or with eclipse's PDE build system.
 
-## Preparations
+## Eclipse Preparations
 
 1. download latest Eclipse IDE for Java EE Developers: https://www.eclipse.org/downloads/eclipse-packages/
 1. start eclipse and use C:\rssowlnixprj\ as your workspace folder.
 
 
-## Configuring Eclipse
+## Eclipse Configuration
 
 menu: Window | Preferences | Java | Installed JREs
 
@@ -53,7 +69,7 @@ menu: Window | Preferences | Java | Installed JREs
 1. Apply and Close
 
 
-## Adding source code to eclipse
+## Adding source code to Eclipse
 
 1. menu: File | Import... | General | Existing Project Into Workspace...
 1. directory: C:\rssowlnixprj\RSSOwlnix\
@@ -61,7 +77,7 @@ menu: Window | Preferences | Java | Installed JREs
 1. finish with all checked
 
 
-## Maven (m2e) (easy)
+## Maven in Eclipse (easy)
 
 1. first time setup: in file tree on the left open RSSOwlnix folder and right click pom.xml then Run As/Maven build...
 1. Goals: clean verify -Dmaven.test.skip=true
@@ -75,7 +91,7 @@ menu: Window | Preferences | Java | Installed JREs
 ## Eclipse PDE build system (not so easy)
 
 
-### Target Platform
+### Eclipse Target Platform
 
 1. open releng\target_platform\target_platform.target (every time you show the target_platform like this it will do a refresh of the view, showing you the selected dependencies)
 1. at top right, click to set as active target platform (only visible if not aktive platform)
@@ -83,7 +99,7 @@ menu: Window | Preferences | Java | Installed JREs
 1. close the target platform window
 
 
-### Exporting Product
+### Eclipse Exporting Product
 
 1. open releng\product_manual_export\rssowlnix.product
 1. at top right click on the icon for "Export an Eclipse Product"
