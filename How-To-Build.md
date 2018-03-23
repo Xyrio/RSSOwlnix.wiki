@@ -1,3 +1,9 @@
+##### Table of Contents
+[Overview](#Overview)  
+[Console (very easy)](#Console-(very-easy))  
+
+# Overview
+
 for the console build you can just download maven and compile from console and use whatever ide you like.
 
 or you can use eclipse to run it directly from eclipse and also build using eclipse PDE system (graphical) but also using maven (m2e) which is already integrated as a plugin in eclipse-ee.
@@ -9,12 +15,6 @@ we skip running all tests for now as some fail because they need to be improved 
 1. if you intend to use eclipse make sure you have another dirtyable parent folder for the eclipse workspace like: C:\rssowlnixprj\RSSOwlnix\README.md
 
 1. note: macos binaries seem to have the wrong folder/file structure, look at how 2.2.1 is packaged or the bundle_b for later releases as to how the folder/file structure should be. ( https://github.com/Xyrio/RSSOwlnix/issues/4 )
-
-
-# (optional) do this if you want to use eclipse
-
-1. download latest Eclipse IDE for Java EE Developers: https://www.eclipse.org/downloads/eclipse-packages/
-1. start eclipse and use C:\rssowlnixprj\ as your workspace folder.
 
 
 # Console (very easy)
@@ -34,6 +34,11 @@ build from console using maven then run standalone
 # Eclipse
 
 in eclipse you have 2 ways to build, using maven or with eclipse's PDE build system.
+
+## Preparations
+
+1. download latest Eclipse IDE for Java EE Developers: https://www.eclipse.org/downloads/eclipse-packages/
+1. start eclipse and use C:\rssowlnixprj\ as your workspace folder.
 
 
 ## Configuring Eclipse
