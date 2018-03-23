@@ -408,7 +408,7 @@
 
 <a class="faqentry" name="item_6c"><b>Is there a portable version?</p>
 <p>
-  <a href="https://github.com/Xyrio/RSSOwlnix/wiki/Portable" target="_blank">Portable</a>
+  <a href="https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Portable" target="_blank">https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Portable</a>
 </p>
 
 <a class="faqentry" name="item_7"><b>Is there any tutorial available?</p>
