@@ -24,7 +24,7 @@
   <li><a href="#item_2">How do I update from previous versions?</a></li>
   <li><a href="#item_2a">Why is the automatic update not working?</a></li>
   <li><a href="#item_3">How do I update from RSSOwlnix 1 to RSSOwlnix 2?</a></li>
-  <li><a href="#item_4">How do I install RSSOwlnix into Eclipse? (only until 2.2.1)</a></li>
+  <li><a href="#item_4">How do I install RSSOwlnix into Eclipse? (for version 2.2.1)</a></li>
   <li><a href="#item_4a">Can RSSOwlnix be installed silently and unattended?</a></li>
   <li><a href="#item_4aa">How do I specify the location of the profile folder?</a></li>
   <li><a href="#item_4b">Is it possible to install RSSOwlnix with a preset list of feeds?</a></li>
@@ -73,13 +73,13 @@
 <p>
   In order to run RSSOwlnix, make sure that <a href="http://java.com/en/download/manual.jsp" target="_blank">Java</a> is installed.
   2.2.1 needs at least java 5 32bit and at most java 8 32bit.
-  See release page for required java version for other <a href="https://github.com/Xyrio/RSSOwlnix/releases" target="_blank">releases</a>
+  See <a href="https://github.com/Xyrio/RSSOwlnix/releases" target="_blank">releases</a> page for required java version of other <a href="https://github.com/Xyrio/RSSOwlnix/releases" target="_blank">releases</a>
 </p>
 
 <a class="faqentry" name="item_1">I am not sure if I use the latest RSSOwlnix version.</a>
 <p>
-  To make sure you run the latest version of RSSOwlnix you might check for an update (just click <i>Help | Check for Updates</i>). By default RSSOwlnix automatically performs 
-  an update check after startup.<br /> This setting may be changed (just unselect <i>Tools | Preferences | Install/Updates | Automatic Updates, for Program Updates after startup</i>).
+  To make sure you run the latest version of RSSOwlnix you might check for an update (just click <i>Help | Check for Updates</i>). By default RSSOwlnix does not automatically perform 
+  an update check after startup.<br /> This setting may be changed (see <i>Tools | Preferences | Install/Updates | Automatic Updates</i>).
 </p>
 
 <a class="faqentry" name="item_2"><b>How do I update from previous versions?</p>
@@ -122,7 +122,7 @@
     and RSSOwlnix 2 are not the same. Simply start RSSOwlnix 1 and all your data is back where you left it!
 </p>
 
-<a class="faqentry" name="item_4"><b>How do I install RSSOwlnix into Eclipse? (only until 2.2.1)</p>
+<a class="faqentry" name="item_4"><b>How do I install RSSOwlnix into Eclipse? (for version 2.2.1)</p>
 <p>
   Instructions for <b>Eclipse 3.4.x</b>:
   <ul>
