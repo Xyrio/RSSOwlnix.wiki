@@ -459,6 +459,7 @@
     <li><i>-nosplash</i> will hide the splash screen on startup</li>
     <li><i>-data &lt;path&gt;</i> denotes the directory to use for storing the profile</li>
     <li><i>-vm &lt;javaVM&gt;</i> specifies the Java VM to be used</li>
+    <li><i>--launcher.appendVmargs</i> will add the arguments from the ini file and those directly appended to the exe together. otherwise when RSSOwlnix.exe itself has arguments only those will be used.</li>
     <li><i>-vmargs &lt;arguments&gt;</i> where arguments can be any of the following:</li>
         <li style="padding-left: 15px;"><i>-DdisableUpdate=true</i> will disable the integrated update feature</li>
         <li style="padding-left: 15px;"><i>-DdisableNotifierTransparency</i> will disable transparency for the notifier</li>
