@@ -186,15 +186,15 @@ note: p2 updating does not work when started like this.
 |org.rssowl.feature.tests                 | collects stuff for tests
 |org.rssowl.lib.db4o                      | lib for the object database named db4o
 |org.rssowl.lib.httpclient                | lib for http* connections
-|org.rssowl.lib.httpclient.p2             | helper project to easyly download http jars from maven repository and make them osgi compatible. they are then moved over to the other httpclient project.
+|org.rssowl.lib.httpclient.p2             | helper project to easyly download httpclient jars from maven repository and make them osgi compatible. they are then manually moved over to the other httpclient project.
 |org.rssowl.lib.jdom                      | lib for understanding xml files
 |org.rssowl.lib.lucene                    | lib for searching
 |org.rssowl.ui                            | gui code for the program
 |releng                                   | release engeneering (maven)
 |releng/configuration                     | configuration, has list of target operating systems to build for (maven)
 |releng/product                           | product file (maven)
-|releng/product_manual_export             | product file for manual exporting the (eclipse way)
-|releng/target_platform                   | defines which external dependencies to download (eclipse way) (used by maven tycho)
+|releng/product_manual_export             | product file for manual exporting (eclipse way)
+|releng/target_platform                   | defines which external dependencies to download (eclipse way) (also used by maven tycho)
 |releng/update                            | generates a repository for program updates (maven)
 |RSSOwlnix                                | root (maven)
 
