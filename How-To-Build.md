@@ -183,7 +183,7 @@ note: p2 updating does not work when started like this.
 |org.rssowl.feature.dependencies          | collects external dependencies
 |org.rssowl.feature.dependencies.updater  | collects external dependencies for the updater
 |org.rssowl.feature.eclipse               | collects stuff for installing as a plugin into eclipse official program (not tried yet after 2.2.1)
-|org.rssowl.feature.tests                 | collects stuff for tests
+|org.rssowl.feature.tests                 | automated junit tests
 |org.rssowl.lib.db4o                      | lib for the object database named db4o
 |org.rssowl.lib.httpclient                | lib for http* connections
 |org.rssowl.lib.httpclient.p2             | helper project to easyly download httpclient jars from maven repository and make them osgi compatible. they are then manually moved over to the other httpclient project.
