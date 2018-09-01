@@ -12,6 +12,7 @@
   <li><a href="#item_64">How can I run RSSOwlnix on Windows 64 Bits?</a></li>
   <li><a href="#item_langerror">RSSOwlnix is not using the language if selected, why?</a></li>
   <li><a href="#item_macfirewall">On Mac I am always being asked to allow incoming network connections for RSSOwlnix, why?</a></li>
+  <li><a href="#item_macxattrc">mac zip: starting the app gives error "launcher was unable to locate its companion shared library"</a></li>
   <li><a href="#item_langtrans">Some words in RSSOwlnix are wrong or not translated in my version</a></li>
   <li><a href="#item_6b">I found a bug or would like to suggest an enhancement. Where can I report it?</a></li>
   <li><a href="#item_6c">Is there a portable version?</a></li>
@@ -399,6 +400,15 @@
 <a class="faqentry" name="item_macfirewall"><b>On Mac I am always being asked to allow incoming network connections for RSSOwlnix, why?</p>
 <p>
   Please refer to this news post on how to get rid of this annoying dialog: <a href="http://www.rssowl.org/node/311">http://www.rssowl.org/node/311</a>
+</p>
+
+<a class="faqentry" name="item_macxattrc"><b>mac zip: starting the app gives error "launcher was unable to locate its companion shared library"</p>
+<p>
+  Sometimes unzipping the app leaves extended attributes that seem to prevent the startup. The following command line 
+  removes extended attributes and seems to fix the problem:<br/>
+  <b>xattr -c RSSOwlnix.app</b><br/>
+  source: <a href="https://stackoverflow.com/questions/7070968/eclipse-executable-launcher-error-unable-to-locate-companion-shared-library">https://stackoverflow.com/questions/7070968/eclipse-executable-launcher-error-unable-to-locate-companion-shared-library</a><br/>
+more: <a href="https://github.com/Xyrio/RSSOwlnix/issues/4">https://github.com/Xyrio/RSSOwlnix/issues/4</a> 
 </p>
 
 <a class="faqentry" name="item_6b"><b>I found a bug or would like to suggest an enhancement. Where can I report it?</p>
