@@ -40,7 +40,7 @@ we skip running all tests for now as some fail because they need to be improved 
 
 # Get RSSOwlnix Source
 
-1. download source code from https://github.com/Xyrio/RSSOwlnix either using git or as zip. 
+1. download source code from https://github.com/Xyrio/RSSOwlnix using git (zip will not work when using maven as the gitrepository is used by maven tycho to create the qualifier date) 
 1. if you intend to use eclipse make sure you have another dirtyable parent folder for the eclipse workspace like: `C:\rssowlnixprj\RSSOwlnix\README.md`
 
 
