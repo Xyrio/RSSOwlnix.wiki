@@ -46,7 +46,7 @@ we skip running all tests for now as some fail because they need to be improved 
 
 # Note for MacOS
 
-1. note: macos binaries seem to have the wrong folder/file structure, look at how 2.2.1 is packaged or the bundle_b for later releases as to how the folder/file structure should be. ( https://github.com/Xyrio/RSSOwlnix/issues/4 )
+1. note: for macos binaries you might need to remove extended attributes: xattr -c RSSOwlnix.app ( https://github.com/Xyrio/RSSOwlnix/issues/4 )
 
 
 # Console (very easy)
