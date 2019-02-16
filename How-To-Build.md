@@ -37,17 +37,14 @@ we skip running all tests for now as some fail because they need to be improved 
 
 1. download latest jdk 8 like from here: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-
 # Get RSSOwlnix Source
 
 1. download source code from https://github.com/Xyrio/RSSOwlnix using git (zip will not work when using maven as the gitrepository is used by maven tycho to create the qualifier date) 
 1. if you intend to use eclipse make sure you have another dirtyable parent folder for the eclipse workspace like: `C:\rssowlnixprj\RSSOwlnix\README.md`
 
-
 # Note for MacOS
 
 1. note: for macos binaries you might need to remove extended attributes: xattr -c RSSOwlnix.app ( https://github.com/Xyrio/RSSOwlnix/issues/4 )
-
 
 # Console (very easy)
 
@@ -62,7 +59,6 @@ build from console using maven then run standalone
 1. binaries can be found inside `releng\product\target\products`
 1. p2 repository for updating is at `releng\product\target\repsitory`
 
-
 # Eclipse
 
 in eclipse you have 2 ways to build, using maven or with eclipse's PDE build system.
@@ -71,7 +67,6 @@ in eclipse you have 2 ways to build, using maven or with eclipse's PDE build sys
 
 1. download latest Eclipse IDE for Java EE Developers: https://www.eclipse.org/downloads/eclipse-packages/
 1. start eclipse and use `C:\rssowlnixprj\` as your workspace folder.
-
 
 ## Eclipse Configuration
 
@@ -84,14 +79,12 @@ menu: `Window | Preferences | Java | Installed JREs`
 1. check jdk
 1. Apply and Close
 
-
 ## Adding source code to Eclipse
 
 1. menu: `File | Import... | General | Existing Project Into Workspace...`
 1. directory: `C:\rssowlnixprj\RSSOwlnix\`
 1. check Search for nested projects
 1. finish with all checked
-
 
 ## Maven in Eclipse (easy)
 
@@ -106,14 +99,12 @@ menu: `Window | Preferences | Java | Installed JREs`
 
 ## Eclipse PDE build system (not so easy)
 
-
 ### Eclipse Target Platform
 
 1. open `releng\target_platform\target_platform.target` (every time you show the target_platform like this it will do a refresh of the view, showing you the selected dependencies)
 1. at top right, click to set as active target platform (only visible if not aktive platform)
 1. click reload target platform (or changes to the dependencies will not be available sometimes. they are cached somewhere)
 1. close the target platform window
-
 
 ### Eclipse Exporting Product
 
@@ -146,18 +137,19 @@ note: p2 updating does not work when started like this.
   + fast way: double click `Launch RSSOwl.launch` to open it as text. search for the wrong JRE definition and replace it with the right one (that you configured before, see Configuring Eclipse) like `jdk1.8.0_161`
   + slow way: menu: `Run | Run Configuration...` then select `Eclipse Application | Launch RSSOwl` on tab `Main` select for `Runtime JRE` the JDK you want to use.
 
+
 ## Run Tests from Eclipse
 
 1. menu: `Help | Install New Software...`
 1. choose the url that is for updates like: `http://download.eclipse.org/eclipse/updates/4.7`
 1. install plugin in eclipse `Eclipse Test Framework` to be able to run tests direclty from eclipse
 
-
 ### Run all Tests from Eclipse
 
-1. close any running RSSOwl or RSSOwlnix instance, event outside of eclipse or some tests may not work.
+1. close any running RSSOwl/RSSOwlnix instance or some tests may not work.
 1. right click the test file `org.rssowl.core.tests\Launch RSSOwl Tests.launch` then `Run As | Launch RSSOwl Tests`
-
+  - under Main tab be sure to have the following set
+    + Run an application: [No Application] - Headless Mode
 
 ### Run one Test from Eclipse
 
@@ -220,12 +212,12 @@ note: p2 updating does not work when started like this.
       + rest off
 1. you can use a file system urls like: `file:/C:\folder` to update - https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Install-Addons-or-Translations
 
-
 ## Build Addons with Console
 
 (Maven Tycho)
 
 1. no configuration created yet.
+
 
 # Build Translations
 
@@ -247,7 +239,6 @@ note: p2 updating does not work when started like this.
       + on = Allow for binary cycles in target platform
       + rest off
 1. you can use a file system urls like: `file:/C:\folder` to update - https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Install-Addons-or-Translations
-
 
 ## Build Translations with Console
 
