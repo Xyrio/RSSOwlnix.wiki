@@ -102,7 +102,7 @@ menu: `Window | Preferences | Java | Installed JREs`
 ### Eclipse Target Platform
 
 1. open `releng\target_platform\target_platform.target` (every time you show the target_platform like this it will do a refresh of the view, showing you the selected dependencies)
-1. at top right, click to set as active target platform (only visible if not aktive platform)
+1. at top right, click to set as active target platform (only visible if not already active platform)
 1. click reload target platform (or changes to the dependencies will not be available sometimes. they are cached somewhere)
 1. close the target platform window
 
@@ -135,7 +135,7 @@ note: p2 updating does not work when started like this.
 ### Common errors
 - Cannot locate JRE definition: `jdk1.8.0_151`. Launch aborted. (or some other version)
   + fast way: double click `Launch RSSOwl.launch` to open it as text. search for the wrong JRE definition and replace it with the right one (that you configured before, see Configuring Eclipse) like `jdk1.8.0_161`
-  + slow way: menu: `Run | Run Configuration...` then select `Eclipse Application | Launch RSSOwl` on tab `Main` select for `Runtime JRE` the JDK you want to use.
+  + slow way: menu: `Run | Run Configuration...` then select `Eclipse Application | Launch RSSOwl` under tab `Main` for `Runtime JRE` select the JDK you want to use.
 
 
 ## Run Tests from Eclipse
@@ -148,8 +148,8 @@ note: p2 updating does not work when started like this.
 
 1. close any running RSSOwl/RSSOwlnix instance or some tests may not work.
 1. right click the test file `org.rssowl.core.tests\Launch RSSOwl Tests.launch` then `Run As | Launch RSSOwl Tests`
-  - under Main tab be sure to have the following set
-    + Run an application: [No Application] - Headless Mode
+   - under tab `Main` have the following set
+     + Run an application: [No Application] - Headless Mode
 
 ### Run one Test from Eclipse
 
