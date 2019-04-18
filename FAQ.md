@@ -67,6 +67,7 @@
   <li><a href="#item_15">Is it possible to contact the developers?</a></li>
   <li><a href="#item_16">Is there instructions on how to build RSSOwlnix from source?</a></li>
   <li><a href="#item_17">I have a question that is not answered in this FAQ. What can I do?</a></li>
+  <li><a href="#item_18">How to view db file contents directly?</a></li>
 </ul>
 
 
@@ -419,6 +420,11 @@ more: <a href="https://github.com/Xyrio/RSSOwlnix/issues/4">https://github.com/X
 <a class="faqentry" name="item_6c"><b>Is there a portable version?</p>
 <p>
   <a href="https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Portable" target="_blank">How To Portable</a>
+</p>
+
+<a class="faqentry" name="item_18"><b>How to view db file contents directly?</p>
+<p>
+  <a href="http://www.softsea.com/review/db4o-Object-Manager.html" target="_blank">http://www.softsea.com/review/db4o-Object-Manager.html</a>
 </p>
 
 <a class="faqentry" name="item_7"><b>Is there any tutorial available?</p>
