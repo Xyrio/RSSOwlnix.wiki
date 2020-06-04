@@ -87,7 +87,7 @@
 <a class="faqentry" name="item_2"><b>How do I update from previous versions?</p>
 <p>
   Updating an existing RSSOwlnix is very easy! All settings and subscriptions are stored in your user-home directory in a 
-    folder called ".rssowl2" that is independent from RSSOwlnix's installation folder. We recommend using <i>Help | Check for updates</i>
+    folder called ".rssowlnix-beta" that is independent from RSSOwlnix's installation folder. We recommend using <i>Help | Check for updates</i>
     to update your version to the latest one. Otherwise, simply copy the new RSSOwlnix into the same folder of the old RSSOwlnix, overwriting it.
 </p>
 
@@ -169,20 +169,20 @@
 
 <a class="faqentry" name="item_4aa">How do I specify the location of the profile folder?</p>
 <p>
-  RSSOwlnix automatically creates a folder called <i>.rssowl2</i> to store the application profile:
+  RSSOwlnix automatically creates a folder called <i>.rssowlnix-beta</i> to store the application profile:
   <ul>
-    <li>Windows 7: C:/Users/&lt;your.name&gt;/.rssowl2</li>
-    <li>Windows Vista: C:/Users/&lt;your.name&gt;/.rssowl2</li>
-        <li>Windows XP: C:/Documents and Settings/&lt;your.name&gt;/.rssowl2</li>
-        <li>Linux: &lt;home.dir&gt;/.rssowl2</li>
-        <li>Mac: &lt;home.dir&gt;/.rssowl2</li>
+    <li>Windows 7: C:/Users/&lt;your.name&gt;/.rssowlnix-beta</li>
+    <li>Windows Vista: C:/Users/&lt;your.name&gt;/.rssowlnix-beta</li>
+        <li>Windows XP: C:/Documents and Settings/&lt;your.name&gt;/.rssowlnix-beta</li>
+        <li>Linux: &lt;home.dir&gt;/.rssowlnix-beta</li>
+        <li>Mac: &lt;home.dir&gt;/.rssowlnix-beta</li>
     </ul> 
     To change the location of this profile, do as follows:
     <ul>
       <li>Close RSSOwlnix</li>
       <li>Open <i>config.ini</i> from the folder <i>configuration</i> in the installation directory of RSSOwlnix</li>
       <li>Adjust the value of <i>osgi.instance.area.default</i> to match with the desired location</li>
-      <li>Make sure to copy over existing profile data from the <i>.rssowl2</i> folder to not loose your data</li>
+      <li>Make sure to copy over existing profile data from the <i>.rssowlnix-beta</i> folder to not loose your data</li>
       <li>Adjust the value of <i>osgi.configuration.area</i> to match with the desired location</li>
       <li>Save <i>config.ini</i></li>
       <li>Start RSSOwlnix</li>
@@ -204,11 +204,11 @@
   You can export the log file from <i>Help | Export Logfile</i>.
     In case of a serious error, where RSSOwlnix would not even start, you can find the log file in the filesystem here:
     <ul>
-        <li>Windows 7: C:/Users/&lt;your.name&gt;/.rssowl2/.metadata/.log</li>
-        <li>Windows Vista: C:/Users/&lt;your.name&gt;/.rssowl2/.metadata/.log</li>
-        <li>Windows XP: C:/Documents and Settings/&lt;your.name&gt;/.rssowl2/.metadata/.log</li>
-        <li>Linux: &lt;home.dir&gt;/.rssowl2/.metadata/.log</li>
-        <li>Mac: &lt;home.dir&gt;/.rssowl2/.metadata/.log</li>
+        <li>Windows 7: C:/Users/&lt;your.name&gt;/.rssowlnix-beta/.metadata/.log</li>
+        <li>Windows Vista: C:/Users/&lt;your.name&gt;/.rssowlnix-beta/.metadata/.log</li>
+        <li>Windows XP: C:/Documents and Settings/&lt;your.name&gt;/.rssowlnix-beta/.metadata/.log</li>
+        <li>Linux: &lt;home.dir&gt;/.rssowlnix-beta/.metadata/.log</li>
+        <li>Mac: &lt;home.dir&gt;/.rssowlnix-beta/.metadata/.log</li>
     </ul>
 </p>
 
@@ -233,16 +233,16 @@
     <b>Please follow these instructions:</b><br /><br />
     At first, please shutdown any running instance of RSSOwlnix and then open the RSSOwlnix profile directory:
     <ul>
-    <li>Windows 7: <i>C:/Users/&lt;your.name&gt;/.rssowl2</i></li>
-    <li>Windows Vista: <i>C:/Users/&lt;your.name&gt;/.rssowl2</i></li>
-        <li>Windows XP: <i>C:/Documents and Settings/&lt;your.name&gt;/.rssowl2</i></li>
-        <li>Linux: <i>&lt;home.dir&gt;/.rssowl2</i></li>
-        <li>Mac: <i>&lt;home.dir&gt;/.rssowl2</i></li>
+    <li>Windows 7: <i>C:/Users/&lt;your.name&gt;/.rssowlnix-beta</i></li>
+    <li>Windows Vista: <i>C:/Users/&lt;your.name&gt;/.rssowlnix-beta</i></li>
+        <li>Windows XP: <i>C:/Documents and Settings/&lt;your.name&gt;/.rssowlnix-beta</i></li>
+        <li>Linux: <i>&lt;home.dir&gt;/.rssowlnix-beta</i></li>
+        <li>Mac: <i>&lt;home.dir&gt;/.rssowlnix-beta</i></li>
     </ul>
     <span style="color: #8b0000;">
-      <b>Note: </b>On Linux and Mac you might not be able to see the <i>.rssowl2</i> folder using the explorer. Instead, please use a terminal and type:<br />
+      <b>Note: </b>On Linux and Mac you might not be able to see the <i>.rssowlnix-beta</i> folder using the explorer. Instead, please use a terminal and type:<br />
     </span>
-    <pre>cd ~/.rssowl2</pre>
+    <pre>cd ~/.rssowlnix-beta</pre>
     From here, open the folder <i>.metadata\.plugins\org.rssowl.core</i>. The RSSOwlnix database is called
     <b>rssowl.db</b> and should be one of the files in that directory. Now, make sure to backup the <b>rssowl.db</b>
     before making any changes. For instance, copy the file to your Desktop.
@@ -263,7 +263,7 @@
     <ul>
       <li><b>Note:</b> All your previous downloaded news will be lost as a result</li>
       <li>Copy <b>backup.opml</b> and <b>backup_weekly.opml</b> to your Desktop</b></li>
-      <li>Delete the <b>.rssowl2</b> folder</li>
+      <li>Delete the <b>.rssowlnix-beta</b> folder</li>
       <li>Start RSSOwlnix</li>
       <li>From the Welcome Wizard, select <b>Import Feeds from a File or Website</b></li>
       <li>Select one of the OPML files to import</li>
