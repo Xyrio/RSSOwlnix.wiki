@@ -791,7 +791,7 @@ more: <a href="https://github.com/Xyrio/RSSOwlnix/issues/4">https://github.com/X
   Not currently.
 </p>
 
-<a class="faqentry" name="item_18"><b>How to use a separate java version only for RSSOwlix?</p>
+<a class="faqentry" name="item_19"><b>How to use a separate java version only for RSSOwlix?</p>
 <p>
   Download the jre or jdk as a zip or copy the folder of an installed version so that the following folder structure exists: RSSOwlnix\jre\bin\java.exe. 
 </p>
