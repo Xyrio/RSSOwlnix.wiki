@@ -66,9 +66,9 @@
   <li><a href="#item_14">Why is RSSOwlnix 2.0 15 MB in size compared to 5 MB for RSSOwlnix 1.x?</a></li>
   <li><a href="#item_15">Is it possible to contact the developers?</a></li>
   <li><a href="#item_16">Is there instructions on how to build RSSOwlnix from source?</a></li>
-  <li><a href="#item_17">I have a question that is not answered in this FAQ. What can I do?</a></li>
   <li><a href="#item_18">How to view db file contents directly?</a></li>
   <li><a href="#item_19">How to use a separate java version only for RSSOwlix?</a></li>
+  <li><a href="#item_17">I have a question that is not answered in this FAQ. What can I do?</a></li>
 </ul>
 
 
