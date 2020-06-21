@@ -68,6 +68,7 @@
   <li><a href="#item_16">Is there instructions on how to build RSSOwlnix from source?</a></li>
   <li><a href="#item_17">I have a question that is not answered in this FAQ. What can I do?</a></li>
   <li><a href="#item_18">How to view db file contents directly?</a></li>
+  <li><a href="#item_19">How to use a separate java version only for RSSOwlix?</a></li>
 </ul>
 
 
@@ -790,6 +791,10 @@ more: <a href="https://github.com/Xyrio/RSSOwlnix/issues/4">https://github.com/X
   Not currently.
 </p>
 
+<a class="faqentry" name="item_18"><b>How to use a separate java version only for RSSOwlix?</p>
+<p>
+  Download the jre or jdk as a zip or copy the folder of an installed version so that the following folder structure exists: RSSOwlnix\jre\bin\java.exe. 
+</p>
 <a class="faqentry" name="item_17"><b>I have a question that is not answered in this FAQ. What can I do?</p>
 <p>
   Consider starting the RSSOwlnix Tutorial from <i>Help | Tutorial</i> that will help you getting started with RSSOwlnix.
