@@ -1,4 +1,4 @@
-<b>Solving Issues running RSSOwlnix:</b><br />
+# Solving Issues running RSSOwlnix:
 <ul>
   <li><a href="#item_runcleanup" style="color: darkblue;"><b>General Advise before reading on</b></a></li>
   <li><a href="#item_6">RSSOwlnix stopped working. What shall I do?</a></li>
@@ -16,9 +16,10 @@
   <li><a href="#item_langtrans">Some words in RSSOwlnix are wrong or not translated in my version</a></li>
   <li><a href="#item_6b">I found a bug or would like to suggest an enhancement. Where can I report it?</a></li>
   <li><a href="#item_6c">Is there a portable version?</a></li>
+  <li><a href="#item_getrss">what other ways exist to get rss data?</a></li>
 </ul>
 
-<b>Install and Update questions:</b><br />
+# Install and Update questions:
 <ul>
   <li><a href="#item_0">What are the requirements to run RSSOwlnix?</a></li>
   <li><a href="#item_1">I am not sure if I use the latest RSSOwlnix version.</a></li>
@@ -31,7 +32,7 @@
   <li><a href="#item_4b">Is it possible to install RSSOwlnix with a preset list of feeds?</a></li>
 </ul>
 
-<b>General questions:</b><br />
+# General questions:
 <ul>
   <li><a href="#item_7">Is there any tutorial available?</a></li>
   <li><a href="#item_uselang">Can I use RSSOwlnix in my language?</a></li>
@@ -300,7 +301,7 @@
     <li>Enable filters to only show relevant news (<i>View | Filter News</i>)</li>
     <li>Use newspaper or headlines layout with pagination (<i>View | Layout</i>)</li>
     <li>Make use of Saved Searches (see below)</li>
-    <li>Always have the latest version of <a href="http://java.com" target="_blank">Java</a> installed</li>
+    <li>Always have the latest supported version of <a href="http://java.com" target="_blank">Java</a> installed (see changelog.md)</li>
   </ul>
   The <b>clever use of saved searches</b> can be the key to a fast RSSOwlnix especially when you have thousands of news and feeds:
   <ul>
@@ -336,7 +337,7 @@
 <p>
   If RSSOwlnix is running slow for you or RSSOwlnix suddenly stopped working because your computer was running low on memory, here are some Tips and Tricks that will likely help you.
   <ul>
-    <li>Always have the latest version of <a href="http://java.com" target="_blank">Java</a> installed</li>
+    <li>Always have the latest version of <a href="http://java.com" target="_blank">Java</a> installed (see changelog.md)</li>
     <li>Frequently run the Clean-Up wizard with the options enabled to improve application performance and search performance (<i>Tools | Clean Up</i>)</li>
     <li>Configure Clean-Up options to delete old news (<i>Tools | Preferences | Feeds | Clean Up</i>)</li>
     <li>Limit the number of opened tabs (<i>Tools | Preferences | View</i>)</li>
@@ -413,15 +414,25 @@
 more: <a href="https://github.com/Xyrio/RSSOwlnix/issues/4">https://github.com/Xyrio/RSSOwlnix/issues/4</a> 
 </p>
 
-<a class="faqentry" name="item_6b"><b>I found a bug or would like to suggest an enhancement. Where can I report it?</p>
+<a class="faqentry" name="item_6b"><b>I found a bug or would like to suggest an enhancement. Where can I report it?</b>
 <p>
   <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">RSSOwlnix Project Issue Tracker</a>
 </p>
 
-<a class="faqentry" name="item_6c"><b>Is there a portable version?</p>
+<a class="faqentry" name="item_6c"><b>Is there a portable version?</b>
 <p>
   <a href="https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Portable" target="_blank">How To Portable</a>
 </p>
+
+<a class="faqentry" name="item_getrss"><b>what other ways exist to get rss data?</b>
+<p>
+<ul>
+<li>use a web proxy including self written ones that get the rss and provide it over http/https </li>
+<li>let a program periodically get and write the rss to a file and get that file. example: file:///c:\rss_downloads\sitexy.rss </li>
+<li>(2.8.0+) use shell:// to run a script that outputs the rss to stdout. example: shell://python http2rss.py https://website/ </li>
+<li>use something like https://www.selenium.dev/ to use a browser like firefox/chrome/etc to get the rss from more complicated cases, like when javascript needs to be processed to be redirected correctly</li>
+</ul>
+<p>
 
 <a class="faqentry" name="item_18"><b>How to view db file contents directly?</p>
 <p>
