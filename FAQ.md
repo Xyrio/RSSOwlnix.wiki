@@ -428,10 +428,10 @@ more: <a href="https://github.com/Xyrio/RSSOwlnix/issues/4">https://github.com/X
 <p>
 <ul>
 <li>use a web proxy including self written ones that get the rss and provide it over http or https </li>
-<li>use a program to download the rss like: curl, wget or <a href="https://adamtheautomator.com/powershell-download-file">powershell</a></li>
+<li>use a program to download the rss to a file like: curl, wget or <a href="https://adamtheautomator.com/powershell-download-file">powershell</a></li>
 <li>periodically get and write the rss to a file and get that file. example: file:///c:\rss_downloads\sitexy.rss </li>
 <li>(2.8.0+) use shell:// to have rssowlnix read the rss from stdout of a script. example: shell://python http2rss.py https://website/ </li>
-<li>use something like <a href="https://www.selenium.dev">selenium</a> to have a script or program control a browser like firefox or chrome to get the rss of more complicated cases, like when javascript needs to be processed to be redirected correctly to a dynamic page</li>
+<li>use something like <a href="https://www.selenium.dev">selenium</a> to have a script or program control a browser like firefox or chrome to get the rss of more complicated cases, like when javascript needs to be processed to be redirected correctly or pages which are created dynamically using javascript in the browser</li>
 </ul>
 <p>
 
