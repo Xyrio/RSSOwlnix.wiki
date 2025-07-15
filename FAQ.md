@@ -70,6 +70,7 @@
   <li><a href="#item_18">How to view db file contents directly?</a></li>
   <li><a href="#item_19">How to use a separate java version only for RSSOwlix?</a></li>
   <li><a href="#item_17">I have a question that is not answered in this FAQ. What can I do?</a></li>
+  <li><a href="#item_20">How to change the UserAgent that is reported to a website when downloading rss?</a></li>
 </ul>
 
 
@@ -811,4 +812,9 @@ more: <a href="https://github.com/Xyrio/RSSOwlnix/issues/4">https://github.com/X
 <p>
   Consider starting the RSSOwlnix Tutorial from <i>Help | Tutorial</i> that will help you getting started with RSSOwlnix.
   You can also use <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">issues tracker</a> to ask questions. 
+</p>
+
+<a class="faqentry" name="item_20"><b>How to change the UserAgent that is reported to a website when downloading rss?</p>
+<p>add at the end of rssowlnix.ini the following line:
+<pre>-DRSSOWLNIX_USER_AGENT="Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0"</pre>
 </p>
