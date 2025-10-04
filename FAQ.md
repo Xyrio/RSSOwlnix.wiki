@@ -15,7 +15,7 @@
   <li><a href="#item_macxattrc">mac zip: starting the app gives error "launcher was unable to locate its companion shared library"</a></li>
   <li><a href="#item_langtrans">Some words in RSSOwlnix are wrong or not translated in my version</a></li>
   <li><a href="#item_6b">I found a bug or would like to suggest an enhancement. Where can I report it?</a></li>
-  <li><a href="#item_6c">Is there a portable version?</a></li>
+  <li><a href="#item_portable_version">Is there a portable version?</a></li>
   <li><a href="#item_getrss">what other ways exist to get rss data?</a></li>
 </ul>
 
@@ -420,7 +420,7 @@ more: <a href="https://github.com/Xyrio/RSSOwlnix/issues/4">https://github.com/X
   <a href="https://github.com/Xyrio/RSSOwlnix/issues" target="_blank">RSSOwlnix Project Issue Tracker</a>
 </p>
 
-<a class="faqentry" name="item_6c"><b>Is there a portable version?</b>
+<a class="faqentry" name="item_portable_version"><b>Is there a portable version?</b>
 <p>
   <a href="https://github.com/Xyrio/RSSOwlnix/wiki/How-To-Portable" target="_blank">How To Portable</a>
 </p>
